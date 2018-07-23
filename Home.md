@@ -32,9 +32,14 @@ PackingList
 PackingContainer
  - name: String
  - items[String]
+
 Destination
  - name: String
- - things to do
+ - things to do: [Activity]
+
+Activity:
+- name: String
+- notes: String
 
 DestinationPair
  - distanceBetween: Double
