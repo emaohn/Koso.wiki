@@ -15,6 +15,7 @@ A user opens the app... [complete this thought]
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
+
 ​Project Abstract class?
  - last edited/viewed: Date
  - title: String
@@ -56,7 +57,7 @@ Habit
  - name: String
  - 
 
-Event:
+Event: Project
 
 
 ## Views
@@ -79,7 +80,12 @@ probably...​
 - models and helper/service classes figured out
 - firebase implemented
 - be able to do all the basic features: create project, edit, delete, view, habits, calendar etc. 
-​
+​-** Monday:** Finish plan and design for app by 5:00 PM --> should have an idea of how to get started tomorrow for coding
+- **Tuesday:** Have storyboards set up and refactored + bar buttons--> connect to view controllers ad views by lunch time. Make models/other files. Finish flow and set up core data by 5:00. 
+- **Wednesday:** Focus on implementing School/Work project manager. By 12:00 set up all models relating to it and have users able to enter deadlines and add task objects. By 5:00 they should be able to be saved and viewed/edited.
+- **Thursday:** Focus on implementing Travel manager. by 12:00 have models set up and users able to enter location and dates. By 5:00 have people able to add daily plans
+- **Friday:** By 12:00 have packing lists done and by 5:00 be able to save, edit, and view
+
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
 - add specifics to project manager
@@ -87,6 +93,11 @@ probably...​
 - debugging
 - convert habit stuff into graphs?
 - make sure everything works perfectly
+- **Monday:** Test until 12:30 and mark down all bugs. Work through bugs until 5:00
+- **Tuesday:** If finished fixing bugs, implement the "custom/personal" project. Try to finish by 5:00
+- **Wednesday:** By 12:00, have habit tracker models set up and layouting of views. By 5:00 have users able to create new habits and select days
+- **Thursday:** Implement calendar and have projects auto inserted into the calendar by 5:00
+- **Friday:** Settings page done by 2:00. Debug until 5:00
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
@@ -96,3 +107,8 @@ probably...​
 - videos
 - finalize UI
 - debug if really necessary
+- **Monday:** Design launch screen and basic customization/UI for entire day. Decide on color theme and create color structs
+- **Tuesday:** Add swipe detections and continue polishing UI
+- **Wednesday:** Polish UI and record tutorials by 3:00. Insert into app 
+- **Thursday:** Screen shots + buy apple development thingy. At 11:00 --> final testing and debugging. Make sure everything works perfectly.
+- **Friday:** Prepare launch. Launch app by 5:00
