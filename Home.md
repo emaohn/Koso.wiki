@@ -107,8 +107,8 @@ probably...​
 - videos
 - finalize UI
 - debug if really necessary
-- **Monday:** Design launch screen and basic customization/UI for entire day. Decide on color theme and create color structs
-- **Tuesday:** Add swipe detections and continue polishing UI
-- **Wednesday:** Polish UI and record tutorials by 3:00. Insert into app 
-- **Thursday:** Screen shots + buy apple development thingy. At 11:00 --> final testing and debugging. Make sure everything works perfectly.
-- **Friday:** Prepare launch. Launch app by 5:00
+- **Monday:** Design launch screen and basic customization/UI for entire day. Decide on color theme and create color structs until 3:00. Screen shots + buy apple development thingy for the rest of the day and prepare to ship app.
+- **Tuesday:** Add swipe detections and continue polishing UI until 1:00. After that prepare for app ship. Ship if possible.
+- **Wednesday:** If haven't shipped app, ship by 10:30. Polish UI and record tutorials by 3:00. Insert into app. 
+- **Thursday:** final testing and debugging. Make sure everything works perfectly. And prepare update release. Have everything done by 3:30 and then update.
+- **Friday:** Prepare for demo day!
