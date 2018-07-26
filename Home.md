@@ -80,11 +80,11 @@ probably...​
 - models and helper/service classes figured out
 - firebase implemented
 - be able to do all the basic features: create project, edit, delete, view, habits, calendar etc. 
-​-** Monday:** Finish plan and design for app by 5:00 PM --> should have an idea of how to get started tomorrow for coding
+​-**Monday:** Finish plan and design for app by 5:00 PM --> should have an idea of how to get started tomorrow for coding
 - **Tuesday:** Have storyboards set up and refactored + bar buttons--> connect to view controllers ad views by lunch time. Make models/other files. Finish flow and set up core data by 5:00. 
-- **Wednesday:** Focus on implementing School/Work project manager. By 12:00 set up all models relating to it and have users able to enter deadlines and add task objects. By 5:00 they should be able to be saved and viewed/edited.
-- **Thursday:** Focus on implementing Travel manager. by 12:00 have models set up and users able to enter location and dates. By 5:00 have people able to add daily plans
-- **Friday:** By 12:00 have packing lists done and by 5:00 be able to save, edit, and view
+- **Wednesday:** Focus on being able to add items into the project. Create and set up entities/models and have data pass between view controllers by 5:00
+- **Thursday:** By 12, fix bug and be able to add ToDo lists to the project. By 3, be able to add agendas. Finish rest of types at home.
+- **Friday:** By 12:00 have be able to save, edit, and view projects. Work a little on UI and constraints. Make user testable by 3
 
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
